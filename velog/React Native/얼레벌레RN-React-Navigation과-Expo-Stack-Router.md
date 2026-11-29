@@ -4,8 +4,8 @@ tags: ["react native"]
 date: 2024-05-30
 velog_id: e0dca3e6-d6c4-4c21-a691-681d1d377b43
 velog_url: https://velog.io/@steela/얼레벌레RN-React-Navigation과-Expo-Stack-Router
-velog_updated: 2026-11-21T13:28:54.355Z
-synced_at: 2026-11-22
+velog_updated: 2026-11-26T19:08:39.288Z
+synced_at: 2026-11-29
 ---
 
 > 🔗 원본: [velog.io/@steela/얼레벌레RN-React-Navigation과-Expo-Stack-Router](https://velog.io/@steela/얼레벌레RN-React-Navigation과-Expo-Stack-Router) · 📅 2024-05-30

@@ -4,8 +4,8 @@ tags: ["arraybuffer", "crypto", "formData", "fs", "image upload api", "next.js",
 date: 2024-03-24
 velog_id: 3e6a945c-7230-4123-add7-973887af67c0
 velog_url: https://velog.io/@steela/Next.js-이미지-업로드-api
-velog_updated: 2026-11-12T15:01:27.251Z
-synced_at: 2026-11-15
+velog_updated: 2026-11-24T16:39:52.592Z
+synced_at: 2026-11-29
 ---
 
 > 🔗 원본: [velog.io/@steela/Next.js-이미지-업로드-api](https://velog.io/@steela/Next.js-이미지-업로드-api) · 📅 2024-03-24
