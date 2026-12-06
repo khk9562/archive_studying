@@ -4,8 +4,8 @@ tags: ["Level.1", "Python3", "프로그래머스"]
 date: 2024-03-07
 velog_id: af06f6f8-6d83-40fd-b8d8-ffdf2e01f276
 velog_url: https://velog.io/@steela/문자열-내-p와-y의-개수
-velog_updated: 2026-11-26T12:45:52.814Z
-synced_at: 2026-11-29
+velog_updated: 2026-12-04T21:31:56.303Z
+synced_at: 2026-12-06
 ---
 
 > 🔗 원본: [velog.io/@steela/문자열-내-p와-y의-개수](https://velog.io/@steela/문자열-내-p와-y의-개수) · 📅 2024-03-07

@@ -4,8 +4,8 @@ tags: ["JavaScript", "React", "typescript"]
 date: 2025-09-19
 velog_id: 4ecac836-ee4e-4855-a73d-3b65907dd344
 velog_url: https://velog.io/@steela/Typescript-typeof-연산자-유용하게-사용하는-법
-velog_updated: 2026-11-29T05:33:33.880Z
-synced_at: 2026-11-29
+velog_updated: 2026-12-06T03:26:33.206Z
+synced_at: 2026-12-06
 ---
 
 > 🔗 원본: [velog.io/@steela/Typescript-typeof-연산자-유용하게-사용하는-법](https://velog.io/@steela/Typescript-typeof-연산자-유용하게-사용하는-법) · 📅 2025-09-19
