@@ -4,8 +4,8 @@ tags: ["Expo", "react native"]
 date: 2024-05-15
 velog_id: a070c1c1-9a5e-49a9-9d95-bf5abd943fad
 velog_url: https://velog.io/@steela/React-Native-얼레벌레-모바일-개발-시작-0
-velog_updated: 2026-11-25T14:38:44.163Z
-synced_at: 2026-11-29
+velog_updated: 2026-12-12T02:31:34.919Z
+synced_at: 2026-12-14
 ---
 
 > 🔗 원본: [velog.io/@steela/React-Native-얼레벌레-모바일-개발-시작-0](https://velog.io/@steela/React-Native-얼레벌레-모바일-개발-시작-0) · 📅 2024-05-15

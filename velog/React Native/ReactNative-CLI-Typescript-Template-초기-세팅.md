@@ -4,8 +4,8 @@ tags: ["Typescript Template", "cli", "reactnative"]
 date: 2024-06-16
 velog_id: 6f4550a8-b247-4e42-909b-6693bcf29068
 velog_url: https://velog.io/@steela/ReactNative-CLI-Typescript-Template-초기-세팅
-velog_updated: 2026-12-02T23:59:54.162Z
-synced_at: 2026-12-06
+velog_updated: 2026-12-09T17:08:52.769Z
+synced_at: 2026-12-14
 ---
 
 > 🔗 원본: [velog.io/@steela/ReactNative-CLI-Typescript-Template-초기-세팅](https://velog.io/@steela/ReactNative-CLI-Typescript-Template-초기-세팅) · 📅 2024-06-16

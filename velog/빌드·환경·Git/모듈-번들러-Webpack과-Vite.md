@@ -4,8 +4,8 @@ tags: ["vite", "webpack"]
 date: 2024-06-01
 velog_id: 9a20b135-8093-48c1-aae1-c8a529eb2789
 velog_url: https://velog.io/@steela/모듈-번들러-Webpack과-Vite
-velog_updated: 2026-12-02T12:49:35.278Z
-synced_at: 2026-12-06
+velog_updated: 2026-12-12T13:13:33.399Z
+synced_at: 2026-12-14
 ---
 
 > 🔗 원본: [velog.io/@steela/모듈-번들러-Webpack과-Vite](https://velog.io/@steela/모듈-번들러-Webpack과-Vite) · 📅 2024-06-01

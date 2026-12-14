@@ -4,8 +4,8 @@ tags: []
 date: 2024-06-18
 velog_id: b12092ea-b4d7-4f3f-8974-52007c72c632
 velog_url: https://velog.io/@steela/CSS-media-orientation-landscape-portrait
-velog_updated: 2026-12-02T18:54:06.720Z
-synced_at: 2026-12-06
+velog_updated: 2026-12-10T05:54:03.475Z
+synced_at: 2026-12-14
 ---
 
 > 🔗 원본: [velog.io/@steela/CSS-media-orientation-landscape-portrait](https://velog.io/@steela/CSS-media-orientation-landscape-portrait) · 📅 2024-06-18

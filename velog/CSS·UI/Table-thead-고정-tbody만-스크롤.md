@@ -4,8 +4,8 @@ tags: ["CSS", "Table", "Thead", "sticky", "tbody scroll"]
 date: 2024-03-05
 velog_id: 0584d260-22fd-4359-8b81-7b3b03b0dbfd
 velog_url: https://velog.io/@steela/Table-thead-고정-tbody만-스크롤
-velog_updated: 2026-11-07T17:10:48.453Z
-synced_at: 2026-11-08
+velog_updated: 2026-12-10T12:22:32.575Z
+synced_at: 2026-12-14
 ---
 
 > 🔗 원본: [velog.io/@steela/Table-thead-고정-tbody만-스크롤](https://velog.io/@steela/Table-thead-고정-tbody만-스크롤) · 📅 2024-03-05

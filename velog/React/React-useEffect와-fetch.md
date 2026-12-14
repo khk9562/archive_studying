@@ -4,8 +4,8 @@ tags: ["Fetch", "React", "useEffect"]
 date: 2025-01-19
 velog_id: 05ade8f9-7c0a-4724-8467-d10757784910
 velog_url: https://velog.io/@steela/React-useEffect와-fetch
-velog_updated: 2026-11-25T12:36:45.567Z
-synced_at: 2026-11-29
+velog_updated: 2026-12-08T19:19:58.664Z
+synced_at: 2026-12-14
 ---
 
 > 🔗 원본: [velog.io/@steela/React-useEffect와-fetch](https://velog.io/@steela/React-useEffect와-fetch) · 📅 2025-01-19

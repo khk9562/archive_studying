@@ -4,8 +4,8 @@ tags: ["figma", "react native"]
 date: 2024-05-15
 velog_id: 7b6997b7-c41e-43e6-93a8-cda31ed9b957
 velog_url: https://velog.io/@steela/얼레벌레RN-스플래시-화면-만들기-1
-velog_updated: 2026-11-24T23:18:11.484Z
-synced_at: 2026-11-29
+velog_updated: 2026-12-13T08:24:31.374Z
+synced_at: 2026-12-14
 ---
 
 > 🔗 원본: [velog.io/@steela/얼레벌레RN-스플래시-화면-만들기-1](https://velog.io/@steela/얼레벌레RN-스플래시-화면-만들기-1) · 📅 2024-05-15

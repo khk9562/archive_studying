@@ -4,8 +4,8 @@ tags: ["react native", "router"]
 date: 2024-05-15
 velog_id: 6528831e-78e5-45b0-bb55-c43bf384a279
 velog_url: https://velog.io/@steela/얼레벌레RN-페이지-이동하는-법-3.1-라이브러리-설치
-velog_updated: 2026-11-20T16:15:07.843Z
-synced_at: 2026-11-22
+velog_updated: 2026-12-11T13:40:33.483Z
+synced_at: 2026-12-14
 ---
 
 > 🔗 원본: [velog.io/@steela/얼레벌레RN-페이지-이동하는-법-3.1-라이브러리-설치](https://velog.io/@steela/얼레벌레RN-페이지-이동하는-법-3.1-라이브러리-설치) · 📅 2024-05-15
